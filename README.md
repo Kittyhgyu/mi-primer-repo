@@ -1,2 +1,3 @@
 # mi-primer-repo
-mi-primer-repo
+Daniela Medina
+Proyecto de prueba de git hub
